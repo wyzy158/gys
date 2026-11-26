@@ -123,36 +123,6 @@
             "ext": "Ae8DpdkJGH5s9XIrvlLd8DvpiYdkSSaoIDmmvofda4Gpr9yX8k0a4w1wNmnu4CZ4Nnh03XkYIwooJ+psbf6P8ZY="
         },
         {
-            "key": "FourK",
-            "name": "🌔┆望舒┆4K",
-            "type": 3,
-            "api": "csp_App88",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "AV3cDzESDsTIWJ1e0GZQUmOQKfNDMpFhWqSa4cvJKZlVZDKPOBzRbNq+YsDIeVJfxJIlcvy9/9MMJLQR9Yn4P+ABIUU4LXEL+WXhRFcPEDBpGlxkMDqSvKpFJvmPoKC/IA=="
-        },
-        {
-            "key": "SanJiaoZhou",
-            "name": "🌥️┆云归┆4K",
-            "type": 3,
-            "api": "csp_App88",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0,
-            "ext": "AYw+57aVirMpHulq+pwyxEX1UGkmWBETcX32Yp6ZkkvTAnu06xitsJuZdymTwZ70YgSiX+Ga4XisFPKK2Pv4ERJ/y0iGIy9FkpAAVFLF8ltrlb/FEg6CdBcfjWgMUXsibWacZGVzOWczRslQaFUHS2M="
-        },
-        {
-            "key": "Luck",
-            "name": "🍀┆青禾┆4K",
-            "type": 3,
-            "api": "csp_Luck",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "AU/L2JHZ0SsU94LbxPA3emscXG7f5FFdKYn8MSdt/5Uktri/nmW4Z3nNYavRogzuAlOkPfPVG27z4OAdO+fyFhc="
-        },
-        {
             "key": "KaiFan",
             "name": "🍚┆开饭┆4K",
             "type": 3,
@@ -267,17 +237,6 @@
             }
         },
         {
-            "key": "余温",
-            "name": "🧣┆余温┆4K",
-            "type": 3,
-            "api": "csp_App88",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 0,
-            "ext": "AQ97WpArbhKNw60bLglQNeYUtD0UDI1f65KexQmYfUaCO+V3+a8GbSmYodUtb12Q0LQHfv6KdocBICzIhrySNikxI0hWUixd5n/optwTcVcU"
-        },
-        {
             "key": "夜猫",
             "name": "🦉┆夜猫┆4K",
             "type": 3,
@@ -345,14 +304,6 @@
             "filterable": 1,
             "changeable": 0,
             "ext": "Af9dBxsQCjGtIKQ47cJEAnzHtmsGI04C7DCRpNBZk7hshaMWsb76puB4aGapQk4JgYpBV2BKnAQ6GRcUI+/vzYduXc8ItUUvkHR/+LR3Y+NT"
-        },
-        {
-            "key": "zhiqiu",
-            "name": "☘️┆听风┆知秋",
-            "type": 3,
-            "api": "csp_zhiqiu",
-            "searchable": 1,
-            "ext": "ATuDzsbtXNA1mpnRWIpcUB8B2+hY3LMP/3Z1xXurADboE8cAKUOjUN6TXimsApauJg/X7yLotzgNXhCsjAn5wuQ="
         },
         {
             "key": "fishhxq",
@@ -779,6 +730,234 @@
             "filterable": 1,
             "changeable": 1
         },
+		        {
+            "key": "虎牙",
+            "name": "虎牙",
+            "type": 1,
+            "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+            "searchable": 1,
+            "quickSearch": 1,
+            "categories": []
+        },
+         {
+            "key": "360资源",
+            "name": "360采集",
+            "type": 1,
+            "api": "https://360zy.com/api.php/provide/vod",
+            "searchable": 1,
+            "quickSearch": 1,
+            "playUrl": "https://bofang.360jiexi.com/?url=",
+            "categories": []
+        },
+       {
+      "key": "牛牛资源",
+      "name": "牛牛采集",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "鸭鸭资源",
+      "name": "鸭鸭采集",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "豪华资源",
+      "name": "豪华采集",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "极速资源",
+      "name": "极速采集",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "非凡资源",
+      "name": "非凡采集",
+      "type": 1,
+      "api": "http://api.ffzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "无水印",
+      "name": "无水印采集",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "光影资源",
+      "name": "光影采集",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "百度资源",
+      "name": "百度采集",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "云解析全站",
+      "name": "云站采集",
+      "type": 1,
+      "api": "https://api.yparse.com/api/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "云解析云播",
+      "name": "云播采集",
+      "type": 1,
+      "api": "https://api.yparse.com/api/m3u8/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "云解析新闻",
+      "name": "云新闻采集",
+      "type": 1,
+      "api": "https://api.yparse.com/api/news",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "茅台资源",
+      "name": "茅台采集",
+      "type": 1,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "金鹰资源",
+      "name": "金鹰采集",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "速播资源",
+      "name": "速播采集",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "速播云",
+      "name": "速播云采集",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod/from/subyun/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "影剧资源",
+      "name": "影剧采集",
+      "type": 1,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "虎牙资源",
+      "name": "虎牙采集",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "猫眼",
+      "name": "猫眼采集",
+      "type": 1,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "最大资源",
+      "name": "最大采集",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+    {
+      "key": "U酷资源",
+      "name": "U酷采集",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": []
+    },
+   {
+    "key":"建安资源",
+    "name":"建安采集",
+    "type":1,
+    "api":"http://154.219.117.232:9981/jacloudapi.php/provide/vod/",
+    "url":"https://jx.789jiexi.icu:4433/?url=",
+    "searchable":1,
+    "quickSearch":1
+   },
+        {
+      "key": "360",
+      "name": "秒播采集",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod?",
+      "searchable": 1,
+      "changeable": 1,
+      "categories": []
+    },
+		{
+      "key": "光速",
+      "name": "光速采集"
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2,
+      "categories": []
+    },
         {
             "key": "HonHon",
             "name": "🍅┆红红┆短剧",
